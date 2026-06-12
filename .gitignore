@@ -1,0 +1,5 @@
+figures/
+raw/
+__pycache__/
+.DS_Store
+template_demo.png

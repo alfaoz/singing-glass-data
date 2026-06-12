@@ -15,6 +15,7 @@ acoustic spectra were recorded with the [BWM Spectrum Analysis Software](http://
 | `per_level_summary.csv` | per-volume mean and standard deviation of the peak frequencies |
 | `mean_spectra.csv` | trial-averaged magnitude spectrum (dB) per volume |
 | `fill_heights.csv` | liquid height (mm) per volume |
+| `mode30_track.csv` | tracked trajectory of the higher structural mode (~1711 Hz when unloaded); `source` says whether the point comes from the averaged spectra or from the full-resolution spectra of the individual trials |
 | `metadata.csv` | per-recording acquisition parameters and analysis window |
 
 #### `sugar_density/` // experiment 2: solute-induced density loading
@@ -29,7 +30,13 @@ acoustic spectra were recorded with the [BWM Spectrum Analysis Software](http://
 #### `calibration/` // preliminary calibration experiment
 | file | description |
 |---|---|
-| `calibration_takes.csv` | 5 continuous-rubbing takes at a fixed 120 mL fill: rubbing rate (rev/s), fundamental frequency, and the high member of the split rim-mode doublet |
+| `calibration_takes.csv` | 5 continuous-rubbing takes at a fixed 120 mL fill: rubbing rate (rev/s) w/ uncertainty, fundamental frequency, and the high member of the split rim-mode doublet |
+| `cts_spectra.csv` | averaged spectrum (dB) per continuous-rubbing take, 300--2400 Hz |
+| `rub_spectra.csv` | same for the five back-and-forth takes |
+
+#### `scripts/` // analysis code
+
+every figure and fitted number in the report regenerates from the csv's above by running the scripts in [`scripts/`](scripts/) -- see the script // figure map in [`scripts/README.md`](scripts/README.md). plain numpy / pandas / scipy / matplotlib.
 
 ### notes
 
