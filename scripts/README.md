@@ -28,4 +28,4 @@ figures land in `../figures/`
 
 - scripts read data via relative paths (`../water_level/...`), so run them from anywhere but keep the repo layout.
 - `fig_mode30.py` tracks the higher mode through `mean_spectra.csv` itself; the four fill levels where the mode drops below the averaged-spectrum noise floor are read from `water_level/mode30_track.csv` (median over the full-resolution spectra of the individual trials).
-- raw `.sarec` recordings are available from the authors on request.
+- raw `.sarec` recordings are available on request.
