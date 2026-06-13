@@ -45,4 +45,4 @@ every figure and fitted number in the report regenerates from the csv's above by
   `f2`, `f3` are the harmonics of the stick–slip drive.
 - solution densities are computed from the measured sugar mass and the fixed
   200 mL solution volume (`density_table.csv`).
-- raw audio recordings are available from the authors on request.
+- raw audio recordings are available on request.
